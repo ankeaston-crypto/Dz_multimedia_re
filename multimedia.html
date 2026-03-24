@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Возможности мультимедиа</title>
+<link rel="stylesheet" href="style.css">
+<style>    
+       
+    video {
+        border: 5px solid transparent; /* Рамка вокруг видео */
+        border-radius: 12px;
+        transition: all 0.3s ease;
+        display: block;
+        margin: 0 auto;
+    }
+
+    video:hover {
+        border-color: #5d06ff; /*Подсветка при наведении */
+        box-shadow: 0 0 15px rgba(16, 0, 122, 0.3);
+    }
+     audio {
+        border: 5px solid transparent; /* Рамка вокруг аудио */
+        border-radius: 12px;
+        transition: all 0.3s ease;
+        display: block;
+        margin: 0 auto;
+    }
+
+    audio:hover {
+        border-color: #5d06ff; /*Подсветка при наведении */
+        box-shadow: 0 0 15px rgba(16, 0, 122, 0.3);
+    }
+
+     object {
+        border: 5px solid transparent; /* Рамка вокруг pdf-ки*/
+        border-radius: 12px;
+        transition: all 0.3s ease;
+        display: block;
+        margin: 0 auto;
+    }
+
+    object:hover {
+        border-color: #5d06ff; /*Подсветка при наведении */
+        box-shadow: 0 0 15px rgba(16, 0, 122, 0.3);
+    }
+     iframe {
+        border: 5px solid transparent;/* Рамка вокруг iframe */
+        border-radius: 12px;
+        transition: all 0.3s ease;
+        display: block;
+        margin: 0 auto;
+    }
+
+    iframe:hover {
+        border-color: #5d06ff; /*Подсветка при наведении */
+        box-shadow: 0 0 15px rgba(16, 0, 122, 0.3);
+    }
+</style>
+</head>
+<body>
+<header><h1>Тут будет видео и аудиоконтент</h1></header>
+    <main>
+<section>
+    <h2>Видео про уточку</h2> <!-- Применила width и height, чтобы выровнять размеры -->
+   <figure>
+    <video width="1200" height="800" poster="assets/poster.png" controls crossorigin="anonymous"><!-- CROSSORIGIN со значением anonymous -->
+    <source src="assets/Working9to5explainedby_ducks.mp4" type="video/mp4">
+    <source src="assets/duck_2.webm" type="video/webm">
+    Ваш браузер не поддерживает видео.
+    </video>
+    <figcaption>Уточки почти как люди: многие вещи понимают, только если видят их со стороны</figcaption><!--Пояснения к файлу-->
+    </figure>
+    </section>
+
+<section> 
+    <h2>Песенка про танцующих зомбиков</h2>
+<figure>
+    <audio preload="metadata" controls loop><!--metadata показывает, что загрузить с помощью preload надо только длительность и размер-->
+<source src="assets/02_Bear_Ghost_Necromancin_Dancin.mp3" type="audio/mpeg">
+Ваш браузер не поддерживает аудио.
+</audio>
+<figcaption>Это просто песня моей самой любимой группы</figcaption> <!--Пояснения к файлу-->
+</figure>
+</section>
+
+
+<section>
+    <h2>Полезная книженция</h2>
+   <figure>
+    <object data="assets/теория_и_практика_перевода_1.pdf" type="application/pdf" height="800" width="1200"></object>
+    <figcaption>Учебник по теории и практике перевода</figcaption>
+</figure>
+</section>
+
+<section>
+<h2>Куплинов и бобр</h2>
+<iframe src="https://vkvideo.ru/video_ext.php?oid=-56169357&id=456266738&hash=28d7e08c79b8f992&hd=3" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;"  allowfullscreen></iframe> <!-- Из-за регулярной ошибки 153, по всем видимости, связанной с отключением youtube на территории РФ, пришлось вставить ВК видео =./ -->
+</section>
+    </main>    
+    <footer>
+        Пока что это всё
+    </footer>
+</body>
+</html>

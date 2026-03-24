@@ -1,0 +1,45 @@
+.container {
+  margin: 0 auto;
+  width: 70vw;
+}
+body{
+  background-color: rgb(232, 221, 206);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+ color: rgb(81, 5, 151) ;
+}
+h2 {
+    text-align: center; /* Применила центровку заголовков посередине */
+}
+h1 {
+    text-align: center; /* Применила центровку заголовков посередине */
+    ;
+    
+}
+figcaption {
+text-align: center; /* Добавила стили для figcaption */
+font-size: 25px;
+}
+.row {
+  display: flex;
+  justify-content:space-evenly;
+}
+header ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+header li {
+  list-style-type: none;
+  padding: 0px 10px;
+}
+section {
+  padding: 50px 0;
+}
+footer {
+  padding-top: 300px;
+}
+td {
+  font-size: 18px;
+  padding: 20px 40px;
+  background: rgb(170, 255, 0);
+}
